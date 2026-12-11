@@ -4,7 +4,7 @@ A predictive analytics and data-mining project designed to identify employees at
 
 **Institution:** Bhawanipur Global Campus, Kolkata  
 **Course:** Predictive Analytics (VAC IBM)  
-**Submitted By:** Rishita Das (Roll No: `23441925006`, Class: BBA 3rd Sem)  
+**Submitted By:** Souroshree Mondal (BBA 3rd Sem)  
 **Submitted To:** Mr. Robin Tyagi  
 
 ---
